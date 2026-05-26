@@ -130,9 +130,26 @@ Example values:
 - `DB_PORT=3306`
 - `FLASK_API_URL=http://localhost:5002/api/v1/similarity`
 
+
 ## Screenshots
 
-![Dashboard UI](docs/screenshot-dashboard.svg)
+### Home Page
+![Home Page](docs/Home_page.png)
+
+### Submit Idea Page
+![Submit Idea](docs/Submit_idea_page.png)
+
+### Check Similarity Results
+![Similarity Results](docs/Check_Similarity1.png)
+
+### Originality Detection
+![Originality Detection](docs/Check_Similarity2.png)
+
+### About Page
+![About Page](docs/About_page.png)
+
+### Login and Register
+![Login Register](docs/Login_and_register.png)
 
 ## Notes
 
