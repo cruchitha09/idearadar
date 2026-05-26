@@ -1,0 +1,84 @@
+.explanation {
+  margin-top: -4px;
+  margin-left: 12px;
+  padding: 14px 16px 16px 20px;
+  border-radius: 0 0 16px 16px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border-soft);
+  border-top: none;
+  animation: explanationFade 0.4s ease 0.15s both;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.icon {
+  display: inline-flex;
+  width: 28px;
+  height: 28px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  color: var(--accent, #4f7dff);
+}
+
+.icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.heading {
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.lead {
+  margin: 0 0 10px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+
+.conceptList {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 6px;
+}
+
+.conceptList li {
+  font-size: 0.88rem;
+  color: var(--text);
+  line-height: 1.4;
+}
+
+.conceptList li::marker {
+  color: var(--accent, #4f7dff);
+}
+
+@keyframes explanationFade {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 640px) {
+  .explanation {
+    margin-left: 0;
+    border-top: 1px solid var(--border-soft);
+    border-radius: 0 0 16px 16px;
+  }
+}

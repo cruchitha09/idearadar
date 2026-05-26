@@ -1,0 +1,139 @@
+.skeleton {
+  position: relative;
+  display: grid;
+  gap: 14px;
+  padding: 20px 22px;
+  border-radius: 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  animation: skeletonEnter 0.4s ease both;
+}
+
+.accent {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 5px;
+  background: var(--border-soft);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.headerMain {
+  flex: 1;
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+
+.scoreBlock {
+  display: grid;
+  gap: 8px;
+  align-items: end;
+}
+
+.line {
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    var(--surface-soft) 0%,
+    var(--surface-alt, rgba(255, 255, 255, 0.08)) 50%,
+    var(--surface-soft) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+
+.titleLine {
+  height: 18px;
+  width: min(280px, 75%);
+  border-radius: 8px;
+}
+
+.badgeLine {
+  height: 24px;
+  width: 88px;
+}
+
+.percentLine {
+  height: 36px;
+  width: 64px;
+  margin-left: auto;
+}
+
+.labelLine {
+  height: 12px;
+  width: 96px;
+  margin-left: auto;
+}
+
+.descLine {
+  height: 12px;
+  width: 100%;
+  border-radius: 6px;
+}
+
+.descLine.short {
+  width: 72%;
+}
+
+.progressTrack {
+  height: 12px;
+  border-radius: 999px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border-soft);
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  width: 45%;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    var(--surface-soft) 0%,
+    var(--surface-alt, rgba(255, 255, 255, 0.1)) 50%,
+    var(--surface-soft) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+@keyframes skeletonEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 640px) {
+  .skeleton {
+    padding: 16px 18px;
+  }
+
+  .scoreBlock {
+    width: 100%;
+    padding-top: 8px;
+    border-top: 1px solid var(--border-soft);
+  }
+}

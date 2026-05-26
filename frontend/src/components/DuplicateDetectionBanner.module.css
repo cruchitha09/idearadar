@@ -1,0 +1,163 @@
+.banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 18px 20px;
+  border-radius: 18px;
+  border: 1px solid transparent;
+  animation: bannerEnter 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  position: relative;
+  overflow: hidden;
+}
+
+.banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.danger {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.14) 0%, rgba(127, 29, 29, 0.08) 100%);
+  border-color: rgba(239, 68, 68, 0.35);
+  box-shadow: 0 8px 28px rgba(239, 68, 68, 0.12);
+}
+
+.danger::before {
+  background: radial-gradient(circle at top right, rgba(239, 68, 68, 0.2), transparent 55%);
+}
+
+.caution {
+  background: linear-gradient(135deg, rgba(234, 179, 8, 0.14) 0%, rgba(120, 53, 15, 0.06) 100%);
+  border-color: rgba(234, 179, 8, 0.35);
+  box-shadow: 0 8px 28px rgba(234, 179, 8, 0.1);
+}
+
+.caution::before {
+  background: radial-gradient(circle at top right, rgba(234, 179, 8, 0.18), transparent 55%);
+}
+
+.success {
+  background: linear-gradient(135deg, rgba(34, 197, 94, 0.14) 0%, rgba(6, 78, 59, 0.06) 100%);
+  border-color: rgba(34, 197, 94, 0.32);
+  box-shadow: 0 8px 28px rgba(34, 197, 94, 0.1);
+}
+
+.success::before {
+  background: radial-gradient(circle at top right, rgba(34, 197, 94, 0.16), transparent 55%);
+}
+
+.iconWrap {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  position: relative;
+  z-index: 1;
+}
+
+.iconWrap svg {
+  width: 24px;
+  height: 24px;
+}
+
+.danger .iconWrap {
+  background: var(--dup-danger-icon-bg, rgba(239, 68, 68, 0.2));
+  color: var(--dup-danger-icon, #fca5a5);
+}
+
+.caution .iconWrap {
+  background: var(--dup-caution-icon-bg, rgba(234, 179, 8, 0.22));
+  color: var(--dup-caution-icon, #fde047);
+}
+
+.success .iconWrap {
+  background: var(--dup-success-icon-bg, rgba(34, 197, 94, 0.2));
+  color: var(--dup-success-icon, #86efac);
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 6px;
+  position: relative;
+  z-index: 1;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+.message {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: var(--text-soft);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.danger .badge {
+  background: var(--dup-danger-badge-bg, rgba(239, 68, 68, 0.22));
+  color: var(--dup-danger-badge-text, #fecaca);
+}
+
+.caution .badge {
+  background: var(--dup-caution-badge-bg, rgba(234, 179, 8, 0.22));
+  color: var(--dup-caution-badge-text, #fef08a);
+}
+
+.success .badge {
+  background: var(--dup-success-badge-bg, rgba(34, 197, 94, 0.22));
+  color: var(--dup-success-badge-text, #bbf7d0);
+}
+
+@keyframes bannerEnter {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 640px) {
+  .banner {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .titleRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" rx="24" fill="#111827" />
+  <rect x="40" y="40" width="720" height="80" rx="18" fill="#1f2937" />
+  <rect x="40" y="140" width="520" height="220" rx="18" fill="#1f2937" />
+  <rect x="40" y="390" width="320" height="24" rx="12" fill="#374151" />
+  <rect x="580" y="140" width="180" height="220" rx="18" fill="#1f2937" />
+  <text x="60" y="90" fill="#d1d5db" font-family="Arial, sans-serif" font-size="22">IdeaRadar Screenshot</text>
+  <text x="60" y="180" fill="#9ca3af" font-family="Arial, sans-serif" font-size="18">Dashboard UI with submissions and similarity cards</text>
+</svg>
